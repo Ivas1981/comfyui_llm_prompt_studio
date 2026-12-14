@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-llm-prompt-studio"
+version = "1.3.2"
+description = "Architecture-aware prompt generation and critique for SDXL/SD1.5/Pony/Illustrious/Flux/SD3 via LM Studio"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["requests", "numpy", "pillow>=9.1.0", "opencv-python-headless>=4.7.0", "aiohttp>=3.8"]
+authors = [{ name = "Ivas1981" }]
+
+[project.optional-dependencies]
+face = ["ultralytics>=8.3"]
+urls = { Repository = "https://github.com/Ivas1981/comfyui_llm_prompt_studio" }
+
+[tool.comfy]
+DisplayName = "ComfyUI LLM Prompt Studio"
